@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Khawaja Fraz Ali
+# 👋 Hi there, I'm Khawaja Fraz Ali
 
 ## 💼 Professional Summary
 Senior Linux & Cloud Engineer with 15+ years experience in server management, cloud infrastructure, DevOps, and high-availability systems.
