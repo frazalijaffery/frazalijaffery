@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Hi, I'm Khawaja Fraz Ali
 
-<!--
-**frazalijaffery/frazalijaffery** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💼 Professional Summary
+Senior Linux & Cloud Engineer with 15+ years experience in server management, cloud infrastructure, DevOps, and high-availability systems.
 
-Here are some ideas to get you started:
+## 🌱 Currently Learning
+- AI / Machine Learning
+- Python for Data Science
+- Large Language Models (LLMs)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💬 Ask Me About
+- Linux Servers
+- VPS & Cloud (AWS, Azure)
+- DevOps & Deployment
+- Network Security
+
+## 🛠️ Skills
+- Linux (RHEL, Ubuntu, CentOS)
+- Docker, Kubernetes
+- Apache, Nginx, MySQL
+- CI/CD, Git, Ansible
+
+## 📫 Contact Me
+- 📧 info@sysadmindesk.com  
+- 📞 +92 333 5141982  
